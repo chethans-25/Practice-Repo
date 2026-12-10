@@ -1,3 +1,18 @@
+/*
+Hi Chethan!
+
+Your Secret Santa has left you a quick verification challenge instead of a regular note. Spin up a testbench for the attached santa_vault.v and capture clue_char in ASCII while clue_valid is high to reveal your clue.
+
+To unlock the vault, drive magic_key as a 4-digit BCD value:
+•	Upper Byte ([15:8]): Total clock edges (rising + falling) in 6 full clock cycles.
+•	Lower Byte ([7:0]): Max unsigned decimal value of a 5-bit register minus 6.
+
+Happy simulating!
+Your Secret Santa
+
+*/
+
+
 module santa_vault (
     input  wire        clk,
     input  wire        rst_n,      // Active-low synchronous reset
